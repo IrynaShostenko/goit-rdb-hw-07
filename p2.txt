@@ -1,0 +1,9 @@
+use mydb;
+
+-- 2
+
+SELECT 
+id, 
+date, 
+date + INTERVAL 1 DAY date_plus_one
+FROM orders o;

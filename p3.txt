@@ -1,0 +1,9 @@
+use mydb;
+
+-- 3
+
+SELECT 
+id, 
+date, 
+TIMESTAMP(date) date_timestamp
+FROM orders o;
